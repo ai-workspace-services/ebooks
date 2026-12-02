@@ -1,6 +1,8 @@
 # 电子书全版本目录（PDF · 源码 · 脚本）
 
-- 生成时间：2026-11-20 15:42 CST（Asia/Shanghai）
+- 首次生成：2026-11-20 15:42 CST（Asia/Shanghai）
+- 编号补录：2026-11-28（Asia/Shanghai）将 `design-patterns-ai` 定为 `XW-EB-010`，并增加 `XW-EB-011`《开源 IT 软件案例集》目录占位（尚无合集成书 PDF）。
+- 现行书目刷新：2026-12-02（Asia/Shanghai）。XW-EB-01…09 的「PDF 最新」与 Drive 链接以当日用户清单为准；未对 Drive 做全量再扫描，故下表历史行的体积与修改时间，除新补的最新 PDF 行外，仍沿用 2026-11-20 目录。新补行若未再拉取元数据，大小与 Drive 修改时间记为「—」，不编造。
 - 仓库：[https://github.com/ai-workspace-services/ebooks](https://github.com/ai-workspace-services/ebooks)（默认分支 `main`）
 - 规则：每条 PDF 版本列出 Drive 链接；源码仅在能核对到对应 `VERSION` 提交/标签/Release zip 时填写，**绝不**把旧 PDF 指向当前 `main` 冒充同源。
 - 变体：`-cover` / `-slim` / `-chat` / `试读` / `分章` / `成长计划` 单独标注，不与正文章节合订本混为一谈。
@@ -14,14 +16,15 @@
 | `XW-EB-02` | 图解平台工程 · 云中立实践 | `platform-engineering` | `v0.9.20` | `v0.9.20` | `books/platform-engineering/build.sh` → `build-core.sh` |
 | `XW-EB-03` | 趣谈数据基础设施 · AI 时代 | `data-infra` | `v5.1` | `v5.1` | `books/data-infra/build.sh` → `book/build_book.py` |
 | `XW-EB-04` | 出海第一步 · 一人公司合规全流程 | `chuhai-first-step` | `v1.4` | `v1.3` | `books/chuhai-first-step/build.sh` → `build.py` |
-| `XW-EB-05` | AI 工具出海通关 · 注册与订阅全流程 | `ai-tools-overseas` | `v0.2.6`† | `v0.2.7` | `books/ai-tools-overseas/build.sh` → `src/build.py` |
-| `XW-EB-06` | AI-Native 超级个体 · 新时代游戏 | `ai-native` | `v0.9.6` | `v0.9.6` | `books/ai-native/build.sh` → `build.py` |
+| `XW-EB-05` | AI 工具出海通关 · 注册与订阅全流程 | `ai-tools-overseas` | `v0.2.8`† | `v0.2.7` | `books/ai-tools-overseas/build.sh` → `src/build.py` |
+| `XW-EB-06` | AI-Native 超级个体 · 新时代游戏 | `ai-native` | `v0.9.7`† | `v0.9.6` | `books/ai-native/build.sh` → `build.py` |
 | `XW-EB-07` | XWorkspace Agent Skills 工程规范 | `agent-skills-spec` | `v0.3` | `v0.3` | `books/agent-skills-spec/build.sh` → `build-core.sh` |
 | `XW-EB-08` | 人民币海外卡三条路线攻略 | `cny-overseas-card-routes` | `v1.3` | `v1.2` | `books/cny-overseas-card-routes/build.sh` → `src/build.py` |
 | `XW-EB-09` | 独立开发观察者计划 | `indie-observer` | `v0.1-r5` | `v0.1-r5` | `books/indie-observer/build.sh` → `build-core.sh` |
-| `—` | 图解经典设计模式 · 遇到 AI 时代 | `design-patterns-ai` | `v0.1` | `v0.1` | `books/design-patterns-ai/build.sh` → `build-core.sh` |
+| `XW-EB-010` | 图解经典设计模式 · 遇到 AI 时代 | `design-patterns-ai` | `v0.1` | `v0.1` | `books/design-patterns-ai/build.sh` → `build-core.sh` |
+| `XW-EB-011` | 开源 IT 软件案例集 | `oss-it-cases` | 目录稿（01–04 + 05 Stripe 参考指南） | `v0.1-catalog` | 尚无合订本构建（`CATALOG_ONLY` 占位） |
 
-† Drive 最新 PDF 仍为 `v0.2.6`；main 源码 `v0.2.7`。PDF 最新与 main 源码不一致时并列标注，不以源码静默覆盖 PDF 最新。
+† Drive 最新 PDF（2026-12-02 用户清单）：XW-EB-05 为 `v0.2.8`，XW-EB-06 为 `v0.9.7`。对应 `main` 源码仍为 `v0.2.7`、`v0.9.6`（内容升版 PR 尚未合入：[#16](https://github.com/ai-workspace-services/ebooks/pull/16)、[#14](https://github.com/ai-workspace-services/ebooks/pull/14)）。PDF 最新与 main 源码不一致时并列标注，不以源码静默覆盖 PDF 最新。
 
 ## 分册历史
 
@@ -142,7 +145,8 @@
 | `full` | `AI工具出海通关-注册与订阅全流程-v0.2.4.pdf` | 1.0 MB | 2026-10-25 20:51 CST | [打开](https://drive.google.com/file/d/1K6YNbs2K-vvzOe7rdKmm2tsmxhdh69Ci/view?usp=drivesdk) | **源码未核对到**（Drive 有 PDF；ebooks 仓 VERSION 历史/Release 无对应项） | — |
 | `full` | `AI工具出海通关-注册与订阅全流程-v0.2.5.pdf` | 1.1 MB | 2026-10-30 20:30 CST | [打开](https://drive.google.com/file/d/1qEqo7rKo08vgzwRCMCDJI_LjGKG5UOR2/view?usp=drivesdk) | git `1346d3f` (2026-11-09) · 与 `origin/main` VERSION 一致 | — |
 | `full` | `AI工具出海通关-注册与订阅全流程-v0.2.6.pdf` | 1.2 MB | 2026-11-14 19:09 CST | [打开](https://drive.google.com/file/d/15V24YDIendKxzegDhO1yUq3Tr1z8EOVF/view?usp=drivesdk) | git `2f8e9fb` (2026-11-20) | 3 |
-| `full` | `AI工具出海通关-注册与订阅全流程-v0.2.7`（源码在 main；Drive PDF 未入库） | — | 2026-11-20 | — | git `2b79558` / `8aaf69f` · 与 `origin/main` VERSION `v0.2.7` 一致 | — |
+| `full` | `AI工具出海通关-注册与订阅全流程-v0.2.7`（源码在 main；Drive 上不作为最新正文） | — | 2026-11-20 | — | git `2b79558` / `8aaf69f` · 与 `origin/main` VERSION `v0.2.7` 一致 | — |
+| `full` | `AI工具出海通关-注册与订阅全流程-v0.2.8`（Drive 最新，2026-12-02 用户清单） | — | — | [打开](https://drive.google.com/file/d/1HAN29B0VYoEHGqN3b_EBGdvzM3-2uI_B/view?usp=drivesdk) | 源码在未合入的 [PR #16](https://github.com/ai-workspace-services/ebooks/pull/16)（`feat/ai-tools-overseas-v0.2.8`）；`main` VERSION 仍为 `v0.2.7` | — |
 | `cover` | `AI工具出海通关-注册与订阅全流程-v0.2.5-cover.pdf` | 1.2 MB | 2026-11-09 16:34 CST | [打开](https://drive.google.com/file/d/1rr02eUNN3TXS2VjtY7TO7DGHKn6sBE6z/view?usp=drivesdk) | 封面变体（非正文权威） | 3 |
 | `cover` | `AI工具出海通关-注册与订阅全流程-v0.2.6-cover.pdf` | 1.1 MB | 2026-11-13 20:29 CST | [打开](https://drive.google.com/file/d/1G4-NJ2fZ5JBbqpJQH9f5KLC_G-_6YnNI/view?usp=drivesdk) | 封面变体（非正文权威） | 2 |
 
@@ -171,6 +175,7 @@
 | `full` | `AI-Native超级个体-新时代游戏-v0.9.4.pdf` | 7.1 MB | 2026-10-23 16:59 CST | [打开](https://drive.google.com/file/d/1UylMMVnDKx3rOwLqYlHoQT3fxlMJp87m/view?usp=drivesdk) | **源码未核对到**（Drive 有 PDF；ebooks 仓 VERSION 历史/Release 无对应项） | — |
 | `full` | `AI-Native超级个体-新时代游戏-v0.9.5.pdf` | 7.1 MB | 2026-10-30 20:29 CST | [打开](https://drive.google.com/file/d/1dw3JKKFHKEdyYK0D0QgCUsAssOrEurAY/view?usp=drivesdk) | **源码未核对到**（Drive 有 PDF；ebooks 仓 VERSION 历史/Release 无对应项） | — |
 | `full` | `AI-Native超级个体-新时代游戏-v0.9.6.pdf` | 7.2 MB | 2026-11-09 16:38 CST | [打开](https://drive.google.com/file/d/1YRNgaJ9xyqIOfJio7qa3RbXUVM4C7VKD/view?usp=drivesdk) | git `1346d3f` (2026-11-09) · 与 `origin/main` VERSION 一致 | 5 |
+| `full` | `AI-Native超级个体-新时代游戏-v0.9.7.pdf`（Drive 最新，2026-12-02 用户清单） | — | — | [打开](https://drive.google.com/file/d/1yeQmOqaZ0XXSeAieABXTEXqcKhzWJpBP/view?usp=drivesdk) | 源码在未合入的 [PR #14](https://github.com/ai-workspace-services/ebooks/pull/14)（`0428b7f`）；`main` VERSION 仍为 `v0.9.6`。本机核对正文 88 页。未将本地审阅稿 `v0.9.8` 列为最新 | — |
 | `cover` | `AI-Native超级个体-新时代游戏-v0.9.5-cover.pdf` | 7.1 MB | 2026-10-31 17:29 CST | [打开](https://drive.google.com/file/d/1KxkoyDcVyYS1SU68dJMcEq_-w0RFwDYp/view?usp=drivesdk) | 封面变体（非正文权威） | 2 |
 | `early` | `AI-Native超级个体-成长计划-v0.1.pdf` | 13.6 MB | 2026-10-30 13:26 CST | [打开](https://drive.google.com/file/d/1XZDEHB5HBJLwoq_hvy5zIc5Vmzwxr9-b/view?usp=drivesdk) | 变体 `early`（非正文章节合订本权威） | 2 |
 
@@ -215,7 +220,7 @@
 | `full` | `独立开发观察者计划-AI×可观测SaaS首季-v0.1-r5.pdf` | 9.9 MB | 2026-11-09 16:34 CST | [打开](https://drive.google.com/file/d/1HXiQyf3tLghYUGcBQfjgf2q1QIhOecQj/view?usp=drivesdk) | git `1346d3f` (2026-11-09) · 与 `origin/main` VERSION 一致 | 2 |
 | `cover` | `独立开发观察者计划-AI×可观测SaaS首季-v0.1-r4-cover.pdf` | 7.2 MB | 2026-10-31 17:29 CST | [打开](https://drive.google.com/file/d/1-LWTESk9I4S0rjJGryL904arT4UI6nIh/view?usp=drivesdk) | 封面变体（非正文权威） | 2 |
 
-### `—` · 图解经典设计模式 · 遇到 AI 时代 (`design-patterns-ai`)
+### `XW-EB-010` · 图解经典设计模式 · 遇到 AI 时代 (`design-patterns-ai`)
 
 - 构建脚本：`books/design-patterns-ai/build.sh` → `build-core.sh`
 - `main` 上 VERSION：`v0.1`
@@ -223,6 +228,24 @@
 | 类型 | 版本/名称 | 大小 | Drive 修改时间 | PDF | 源码核对 | 重复 |
 |---|---|---:|---|---|---|---:|
 | `full` | `图解经典设计模式-遇到AI时代-v0.1.pdf` | 2.1 MB | 2026-11-13 20:28 CST | [打开](https://drive.google.com/file/d/16EzI1vYY6okyMkOyAnk64NtR3UH2I8KK/view?usp=drivesdk) | git `a1cd8d8` (2026-11-13) · 与 `origin/main` VERSION 一致 | 3 |
+
+### `XW-EB-011` · 开源 IT 软件案例集 (`oss-it-cases`)
+
+- 状态：目录占位（`v0.1-catalog`）。**尚无合集成书 PDF**，ebooks 仓内也无合订本构建源；`books/oss-it-cases/` 仅存放目录说明。
+- 结构：每套方案 = 一份方案（solution）PDF + 一份构建代码。Drive「[DevOps 解决方案系列](https://drive.google.com/drive/folders/13ivO4i4Ou49zyNZDt_GgHzdje-JFCXmb)」已交付 01–04，并于 2026-11-30（Asia/Shanghai）增补第 5 册参考指南。该册正文写明：与系列并列，不改写既有四册编号。方案 PDF 是未执行模板，不是生产验收报告。
+- 已单独编号的 `XW-EB-07` 不折入本案例集。
+
+| 类型 | 版本/名称 | Drive 修改时间 | PDF / 入口 | 说明 |
+|---|---|---|---|---|
+| `solution` | `01-IaC-DevOps解决方案-v1.0.pdf` | 2026-11-22 00:16 CST | [打开](https://drive.google.com/file/d/19ilKy9_AIxZ7IQ5otN7err877J0mhq71/view?usp=drivesdk) | 构建代码主入口：[iac_modules](https://github.com/ai-workspace-infra/iac_modules) |
+| `solution` | `02-GitLab-DevOps解决方案-v1.0.pdf` | — | [打开](https://drive.google.com/file/d/1Ip99-TEK3eE8-2V19nVNEM2lofRsjazn/view?usp=drivesdk) | 无独立仓；先用 [playbooks](https://github.com/ai-workspace-infra/playbooks) 相邻路径 `init_gitlab/`、`roles/k8s_helm/gitlab/` |
+| `solution` | `03-Gitea-DevOps解决方案-v1.0.pdf` | — | [打开](https://drive.google.com/file/d/1XzTYlneGN2iuynVVUPojtm7vEnOT92IV/view?usp=drivesdk) | 无独立仓；先用 playbooks 相邻路径 `roles/vhosts/gitea/`、`setup-gitea.sh` |
+| `solution` | `04-GitOps与渐进发布解决方案-v1.1.pdf` | 2026-11-22 10:07 CST | [打开](https://drive.google.com/file/d/12_XxtmTdj00OZuJO56hpEO5ABU0BPO33/view?usp=drivesdk) | 构建代码主入口：[gitops](https://github.com/ai-workspace-infra/gitops)；[v1.0](https://drive.google.com/file/d/1MIsrlZ_QNiwmJPZzT244FfPOexyYEDCC/view?usp=drivesdk) 保留 |
+| `solution` | `05 Stripe 海外支付系统对接参考指南` `v1.0`（2026-11-30 增补，10 页） | — | 无独立 Drive 文件 id（2026-12-02 用户清单未给出）；请到[系列文件夹](https://drive.google.com/drive/folders/13ivO4i4Ou49zyNZDt_GgHzdje-JFCXmb)查阅，不编造文件链接 | 正式「一份构建代码」入口待确认 |
+| `source-pack` | `DevOps解决方案系列-四册电子书-源稿.zip` | 2026-11-22 10:07 CST | [打开](https://drive.google.com/file/d/1UJfybuTmJcDGtMfZ8MTHrgfwgmm8cyLV/view?usp=drivesdk) | 只能用来重建方案 PDF，不是实施代码 |
+
+分册方案 PDF 的源码不在本仓；上表不是合集成书版本历史。
+
 
 ## 源码缺口汇总
 
@@ -297,5 +320,5 @@
 ## 说明
 
 - monorepo 于 2026-11-03 `0caad32` Initial import 起才有统一 `VERSION` 追踪；更早 PDF 大多仅有 Drive 归档。
-- 本地 `/workspace/it-history`、`platform-book`、`ai-native-book` 等历史工作区，未逐版本校验前不得当作某一旧 PDF 的精确源码。
+- 本机历史工作区中的旧书稿，未逐版本校验前不得当作某一旧 PDF 的精确源码。
 - 构建脚本路径以当前 monorepo 为准。

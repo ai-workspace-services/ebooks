@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-02 · README 最新书目与 XW-EB-010 / XW-EB-011 目录占位
+- 按用户 2026-12-02（Asia/Shanghai）清单刷新 README「内部编号对照」与封面展示：Drive 最新 PDF 为 XW-EB-01 `v4.9.1`、XW-EB-02 `v0.9.20`、XW-EB-03 `v5.1`、XW-EB-04 `v1.4`、XW-EB-05 `v0.2.8`、XW-EB-06 `v0.9.7`、XW-EB-07 `v0.3`、XW-EB-08 `v1.3`、XW-EB-09 `v0.1-r5`。`main` 源码 VERSION 若落后则与 PDF 最新并列标注，不以源码覆盖 PDF（XW-EB-04 源码仍为 `v1.3`，XW-EB-05 仍为 `v0.2.7`，XW-EB-06 仍为 `v0.9.6`，XW-EB-08 仍为 `v1.2`）。
+- 将《图解经典设计模式 · 遇到 AI 时代》`v0.1` 编为内部编号 `XW-EB-010`（slug 仍为 `design-patterns-ai`）；未改正文、未重打 PDF。
+- 新增《开源 IT 软件案例集》为 `XW-EB-011`（slug `oss-it-cases`），版本 `v0.1-catalog`：仅目录占位，**尚无合集成书 PDF**。目录收录 Drive「DevOps 解决方案系列」01 IaC `v1.0`、02 GitLab `v1.0`、03 Gitea `v1.0`、04 GitOps 与渐进发布 `v1.1`，以及 2026-11-30 增补的 05《Stripe 海外支付系统对接参考指南》`v1.0`（该册正文写明与系列并列，不改写既有四册编号）。每套方案 = 一份方案 PDF + 一份构建代码；02 / 03 的构建代码先记为 `playbooks` 相邻路径，05 的正式入口待确认。05 暂无独立 Drive 文件 id，只链系列文件夹，不编造 id。方案 PDF 按未执行模板著录。已单独编号的 `XW-EB-07` 不折入 011。
+- 自第 10 号起内部编号按三位书写（`XW-EB-010`、`XW-EB-011`），与既有 `XW-EB-01`…`09` 并存。`make all` 与 CI 矩阵遇到 `CATALOG_ONLY` 即跳过，以免空包。
+- 在已合入的 [PR #12](https://github.com/ai-workspace-services/ebooks/pull/12)（内部编号 XW-EB-01…09 与 `docs/version-history.md`）之上，补全 `XW-EB-010` / `XW-EB-011`，并把 Drive 最新版本刷新到 2026-12-02 清单（含 XW-EB-05 `v0.2.8`、XW-EB-06 `v0.9.7`，以及 XW-EB-07 的现行 Drive 文件）。
+- 未将本地审阅稿 XW-EB-06 `v0.9.8`、未合入的 [PR #15](https://github.com/ai-workspace-services/ebooks/pull/15)（独立开发观察者计划 `v0.1-r6`）列为最新。
+
+
 ## 2026-11-20 · AI 工具出海通关 v0.2.7（XW-EB-05）
 - 《AI 工具出海通关 · 注册与订阅全流程》升至 `v0.2.7`：纳入此前未合并的可选第 14 章（新加坡 Starry Blu / 汇丰全球转账到账确认，原 v0.2.6 工作区内容）。
 - 第 7.4 节补充作者案例注意事项：Claude Code 场景下经 **Google Pay** 支付的订阅，在账号封禁后该次经历中未能退款；对照 Anthropic Consumer Terms 与官方退款帮助页，并区分 Google Pay（支付方式）与 Google Play（商店计费）。

@@ -12,8 +12,8 @@
 </tr>
 <tr>
 <td align="center" width="33%"><a href="books/chuhai-first-step/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://xworktech.com/ebooks/covers/overseas-first-step-dark.webp"><img src="https://xworktech.com/ebooks/covers/overseas-first-step-light.webp" width="200" alt="cover"></picture></a><br><code>XW-EB-04</code><br><b>出海第一步 · 一人公司合规全流程</b><br><code>PDF v1.4</code><br><small>main 源码 <code>v1.3</code></small></td>
-<td align="center" width="33%"><a href="books/ai-tools-overseas/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://xworktech.com/ebooks/covers/ai-tools-overseas-dark.webp"><img src="https://xworktech.com/ebooks/covers/ai-tools-overseas-light.webp" width="200" alt="cover"></picture></a><br><code>XW-EB-05</code><br><b>AI 工具出海通关 · 注册与订阅全流程</b><br><code>v0.2.7</code></td>
-<td align="center" width="33%"><a href="books/ai-native/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://xworktech.com/ebooks/covers/ai-native-dark.webp"><img src="https://xworktech.com/ebooks/covers/ai-native-light.webp" width="200" alt="cover"></picture></a><br><code>XW-EB-06</code><br><b>AI-Native 超级个体 · 新时代游戏</b><br><code>v0.9.6</code></td>
+<td align="center" width="33%"><a href="books/ai-tools-overseas/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://xworktech.com/ebooks/covers/ai-tools-overseas-dark.webp"><img src="https://xworktech.com/ebooks/covers/ai-tools-overseas-light.webp" width="200" alt="cover"></picture></a><br><code>XW-EB-05</code><br><b>AI 工具出海通关 · 注册与订阅全流程</b><br><code>PDF v0.2.8</code><br><small>main 源码 <code>v0.2.7</code></small></td>
+<td align="center" width="33%"><a href="books/ai-native/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://xworktech.com/ebooks/covers/ai-native-dark.webp"><img src="https://xworktech.com/ebooks/covers/ai-native-light.webp" width="200" alt="cover"></picture></a><br><code>XW-EB-06</code><br><b>AI-Native 超级个体 · 新时代游戏</b><br><code>PDF v0.9.7</code><br><small>main 源码 <code>v0.9.6</code></small></td>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="books/indie-observer/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://xworktech.com/ebooks/covers/observer-season-1-dark.webp"><img src="https://xworktech.com/ebooks/covers/observer-season-1-light.webp" width="200" alt="cover"></picture></a><br><code>XW-EB-09</code><br><b>独立开发观察者计划：AI × 可观测 SaaS 首季</b><br><code>v0.1-r5</code></td>
@@ -21,8 +21,8 @@
 <td align="center" width="33%"><a href="books/cny-overseas-card-routes/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://xworktech.com/ebooks/covers/cny-overseas-card-routes-dark.webp"><img src="https://xworktech.com/ebooks/covers/cny-overseas-card-routes-light.webp" width="200" alt="cover"></picture></a><br><code>XW-EB-08</code><br><b>人民币 ⇄ 海外卡 · 三条路线攻略</b><br><code>PDF v1.3</code><br><small>main 源码 <code>v1.2</code></small></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="books/design-patterns-ai/"><b>图解经典设计模式 · 遇到 AI 时代</b></a><br><code>v0.1</code><br><sub>未编内部编号</sub></td>
-<td align="center" width="33%"></td>
+<td align="center" width="33%"><a href="books/design-patterns-ai/"><code>XW-EB-010</code><br><b>图解经典设计模式 · 遇到 AI 时代</b></a><br><code>v0.1</code></td>
+<td align="center" width="33%"><a href="books/oss-it-cases/"><code>XW-EB-011</code><br><b>开源 IT 软件案例集</b></a><br><code>v0.1-catalog</code><br><small>目录稿 · 尚无合集成书 PDF</small></td>
 <td align="center" width="33%"></td>
 </tr>
 </table>
@@ -34,7 +34,7 @@
 
 > **版本两栏：**「PDF 最新」= Drive/发行侧当前最新 PDF；「main 源码」= 仓库 `VERSION`。二者不一致时并列写出（如出海第一步 PDF `v1.4` / 源码 `v1.3`；人民币卡 PDF `v1.3` / 源码 `v1.2`），**不要**用较低的源码版本覆盖 PDF 最新。
 
-系列编号 `XW-EB-xx` 固定不变，不随版本号递增。最新 PDF 以 Drive 为准；GitHub Release zip 仍指向已发布资产（部分书正文已升版但 zip 尚未重打）。
+系列编号固定不变，不随版本号递增。既有书目使用两位编号 `XW-EB-01`…`XW-EB-09`；自第 10 号起按三位书写为 `XW-EB-010`、`XW-EB-011`，二者并存。最新 PDF 以 Drive 为准；GitHub Release zip 仍指向已发布资产（部分书正文已升版但 zip 尚未重打）。
 
 | 编号 | 系列 | 最新版本 | 最新 PDF（Drive） |
 |---|---|---|---|
@@ -42,13 +42,13 @@
 | `XW-EB-02` | 图解平台工程 · 云中立实践 | `v0.9.20` | [打开](https://drive.google.com/file/d/1-3ZlangvoxT8qswBIFGGvq5Jsrz9b3-8/view?usp=drivesdk) |
 | `XW-EB-03` | 趣谈数据基础设施 · AI 时代 | `v5.1` | [打开](https://drive.google.com/file/d/1OaenKGbINFoJ9_AZnXLxcOCd0sqDZo7p/view?usp=drivesdk) |
 | `XW-EB-04` | 出海第一步 · 一人公司合规全流程 | `v1.4` | [打开](https://drive.google.com/file/d/1z36up2-1qnYN_vFT_DlMx2TXX_Dv93bg/view?usp=drivesdk) |
-| `XW-EB-05` | AI 工具出海通关 · 注册与订阅全流程 | `v0.2.6` | [打开](https://drive.google.com/file/d/15V24YDIendKxzegDhO1yUq3Tr1z8EOVF/view?usp=drivesdk) |
-| `XW-EB-06` | AI-Native 超级个体 · 新时代游戏 | `v0.9.6` | [打开](https://drive.google.com/file/d/1RR90_uteAAyhtYiGGmfPtu18tNQqg7bq/view?usp=drivesdk) |
-| `XW-EB-07` | XWorkspace Agent Skills 工程规范 · 开放方案 | `v0.3` | [打开](https://drive.google.com/file/d/1Y7CDFvWxPmECEZVL60UCUMLicsEBs8E2/view?usp=drivesdk) |
+| `XW-EB-05` | AI 工具出海通关 · 注册与订阅全流程 | `v0.2.8` | [打开](https://drive.google.com/file/d/1HAN29B0VYoEHGqN3b_EBGdvzM3-2uI_B/view?usp=drivesdk) |
+| `XW-EB-06` | AI-Native 超级个体 · 新时代游戏 | `v0.9.7` | [打开](https://drive.google.com/file/d/1yeQmOqaZ0XXSeAieABXTEXqcKhzWJpBP/view?usp=drivesdk) |
+| `XW-EB-07` | XWorkspace Agent Skills 工程规范 · 开放方案 | `v0.3` | [打开](https://drive.google.com/file/d/1YBUcJ_98XopUBvSLTkw2NR5mi9y7r6Qm/view?usp=drivesdk) |
 | `XW-EB-08` | 人民币 ⇄ 海外卡 · 三条路线攻略 | `v1.3` | [打开](https://drive.google.com/file/d/1ftAz_9O8RdRXvfuIyH_RFEQYs4ooYH17/view?usp=drivesdk) |
 | `XW-EB-09` | 独立开发观察者计划：AI × 可观测 SaaS 首季 | `v0.1-r5` | [打开](https://drive.google.com/file/d/1HXiQyf3tLghYUGcBQfjgf2q1QIhOecQj/view?usp=drivesdk) |
-
-`图解经典设计模式 · 遇到 AI 时代`（`v0.1`）在仓内，暂未编内部编号。
+| `XW-EB-010` | 图解经典设计模式 · 遇到 AI 时代 | `v0.1` | [打开](https://drive.google.com/file/d/16EzI1vYY6okyMkOyAnk64NtR3UH2I8KK/view?usp=drivesdk) |
+| `XW-EB-011` | 开源 IT 软件案例集 | 目录稿（01–04 加 2026-11-30 增补的 05 Stripe 参考指南；源码尚未入 ebooks 仓） | [系列文件夹](https://drive.google.com/drive/folders/13ivO4i4Ou49zyNZDt_GgHzdje-JFCXmb) |
 
 ## 书目介绍
 
@@ -94,7 +94,7 @@
 
 <table><tr><td width="130" valign="top"><a href="books/ai-tools-overseas/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://xworktech.com/ebooks/covers/ai-tools-overseas-dark.webp"><img src="https://xworktech.com/ebooks/covers/ai-tools-overseas-light.webp" width="120" alt="cover"></picture></a></td><td valign="top">
 
-### XW-EB-05 · AI 工具出海通关 · 注册与订阅全流程 · `v0.2.7`
+### XW-EB-05 · AI 工具出海通关 · 注册与订阅全流程 · PDF `v0.2.8`（main 源码 `v0.2.7`）
 
 从网络环境、海外手机号、Gmail，到 ChatGPT、Claude、Grok、Gemini 的注册登录，再到 Codex、Claude Code、Cursor、Antigravity 和 App Store、Google Play 的订阅支付，一条能长期维护的路径。目标不是“一次注册成功”，而是让每个账号关系清楚、可恢复、可管理；前提只有一条：用真实资料，由本人长期控制。
 
@@ -104,11 +104,11 @@
 
 <table><tr><td width="130" valign="top"><a href="books/ai-native/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://xworktech.com/ebooks/covers/ai-native-dark.webp"><img src="https://xworktech.com/ebooks/covers/ai-native-light.webp" width="120" alt="cover"></picture></a></td><td valign="top">
 
-### XW-EB-06 · AI-Native 超级个体 · 新时代游戏 · `v0.9.6`
+### XW-EB-06 · AI-Native 超级个体 · 新时代游戏 · PDF `v0.9.7`（main 源码 `v0.9.6`）
 
 一本开局攻略：不带你再刷一轮“工具收藏”，而是先递一张全局地图——技术人 → AI 工具使用者 → AI 实践者 → AI 系统构建者 → AI 超级个体。它不是手把手训练营，也不承诺一夜暴富，而是帮你判断从哪条支线开始。程序员、运维、架构师、产品经理、独立开发者，想用 AI 打开新机会的技术人都适合。
 
-83 页 · [源码](books/ai-native/) · [Release zip](https://github.com/ai-workspace-services/ebooks/releases/download/v2026.11.03/ai-native-v0.9.6.zip) · [xworktech.com/docs](https://xworktech.com/docs)
+88 页（PDF `v0.9.7`） · [源码](books/ai-native/) · [Release zip](https://github.com/ai-workspace-services/ebooks/releases/download/v2026.11.03/ai-native-v0.9.6.zip) · [xworktech.com/docs](https://xworktech.com/docs)
 
 </td></tr></table>
 
@@ -144,11 +144,29 @@
 
 <table><tr><td valign="top">
 
-### 图解经典设计模式 · 遇到 AI 时代 · `v0.1`
+### XW-EB-010 · 图解经典设计模式 · 遇到 AI 时代 · `v0.1`
 
 到了 AI 时代，我们反而更需要思考设计模式。AI 能飞快写代码，也擅长飞快堆积一本正经、整整齐齐的屎山：接口齐、分层齐，一改就碎。本书不谈 Java 类继承教条，把十八个经典模式落回 Linux 容器原生、Next.js Portal、Go / Gin 与 PostgreSQL 的原语上。先找变化点或一致性问题，再用信号和代价决定是否引入模式。适合一边用 AI 写代码、一边要守住可修改性的工程师。
 
 30 页 · [源码](books/design-patterns-ai/) · [目录索引](books/design-patterns-ai/index.md) · [xworktech.com/docs](https://xworktech.com/docs)
+
+</td></tr></table>
+
+<table><tr><td valign="top">
+
+### XW-EB-011 · 开源 IT 软件案例集 · `v0.1-catalog`
+
+目录稿：每套方案对应一份方案（solution）PDF 和一份构建代码。Drive「DevOps 解决方案系列」已交付 01–04，并于 2026-11-30（Asia/Shanghai）增补第 5 册参考指南《Stripe 海外支付系统对接参考指南》`v1.0`（该册正文写明：与系列并列，不改写既有四册编号）。方案 PDF 是未执行模板，不是生产验收报告；本仓目前尚无合集成书 PDF，也未收入各册构建源码。已单独编号的 `XW-EB-07` 不折入本案例集。
+
+[源码（目录占位）](books/oss-it-cases/) · [系列文件夹（Drive）](https://drive.google.com/drive/folders/13ivO4i4Ou49zyNZDt_GgHzdje-JFCXmb)
+
+| 方案 | 版本 | 方案 PDF | 构建代码 |
+| --- | --- | --- | --- |
+| 01 IaC DevOps 解决方案 | `v1.0` · 24 页 | [01-IaC-DevOps解决方案-v1.0.pdf](https://drive.google.com/file/d/19ilKy9_AIxZ7IQ5otN7err877J0mhq71/view?usp=drivesdk) | 主入口：[ai-workspace-infra/iac_modules](https://github.com/ai-workspace-infra/iac_modules) |
+| 02 GitLab DevOps 解决方案 | `v1.0` · 20 页 | [02-GitLab-DevOps解决方案-v1.0.pdf](https://drive.google.com/file/d/1Ip99-TEK3eE8-2V19nVNEM2lofRsjazn/view?usp=drivesdk) | [ai-workspace-infra/playbooks](https://github.com/ai-workspace-infra/playbooks) 相邻路径：`init_gitlab/`、`roles/k8s_helm/gitlab/`（尚非独立伴侣仓） |
+| 03 Gitea DevOps 解决方案 | `v1.0` · 21 页 | [03-Gitea-DevOps解决方案-v1.0.pdf](https://drive.google.com/file/d/1XzTYlneGN2iuynVVUPojtm7vEnOT92IV/view?usp=drivesdk) | [ai-workspace-infra/playbooks](https://github.com/ai-workspace-infra/playbooks) 相邻路径：`roles/vhosts/gitea/`、`setup-gitea.sh`（尚非独立伴侣仓） |
+| 04 GitOps 与渐进发布解决方案 | `v1.1`（现行）· 25 页 | [04-GitOps与渐进发布解决方案-v1.1.pdf](https://drive.google.com/file/d/12_XxtmTdj00OZuJO56hpEO5ABU0BPO33/view?usp=drivesdk)；[v1.0](https://drive.google.com/file/d/1MIsrlZ_QNiwmJPZzT244FfPOexyYEDCC/view?usp=drivesdk) 保留 | 主入口：[ai-workspace-infra/gitops](https://github.com/ai-workspace-infra/gitops) |
+| 05 Stripe 海外支付系统对接参考指南 | `v1.0` · 10 页 · 2026-11-30 增补 | 脱敏 PDF 已于 2026-11-30 制成；用户清单未给出独立 Drive 文件 id，请到[系列文件夹](https://drive.google.com/drive/folders/13ivO4i4Ou49zyNZDt_GgHzdje-JFCXmb)查阅，不在此编造文件链接 | 正式「一份构建代码」入口待确认 |
 
 </td></tr></table>
 
@@ -160,14 +178,15 @@
 | `XW-EB-02` | 图解平台工程 · 云中立实践 | `v0.9.20` | `v0.9.20` | `make platform-engineering` | Drive | [docs](https://xworktech.com/docs) |
 | `XW-EB-03` | 趣谈数据基础设施 · AI 时代 | `v5.1` | `v5.1` | `make data-infra` | Drive | [docs](https://xworktech.com/docs) |
 | `XW-EB-04` | 出海第一步 · 一人公司合规全流程 | `v1.4` | `v1.3` | `make chuhai-first-step` | — | [docs](https://xworktech.com/docs) |
-| `XW-EB-05` | AI 工具出海通关 · 注册与订阅全流程 | `v0.2.6`† | `v0.2.7` | `make ai-tools-overseas` | — | [docs](https://xworktech.com/docs) |
-| `XW-EB-06` | AI-Native 超级个体 · 新时代游戏 | `v0.9.6` | `v0.9.6` | `make ai-native` | Drive | [docs](https://xworktech.com/docs) |
+| `XW-EB-05` | AI 工具出海通关 · 注册与订阅全流程 | `v0.2.8`† | `v0.2.7` | `make ai-tools-overseas` | — | [docs](https://xworktech.com/docs) |
+| `XW-EB-06` | AI-Native 超级个体 · 新时代游戏 | `v0.9.7`† | `v0.9.6` | `make ai-native` | Drive | [docs](https://xworktech.com/docs) |
 | `XW-EB-07` | XWorkspace Agent Skills 工程规范 · 开放方案 | `v0.3` | `v0.3` | `make agent-skills-spec` | — | [docs](https://xworktech.com/docs) |
 | `XW-EB-08` | 人民币 ⇄ 海外卡 · 三条路线攻略 | `v1.3` | `v1.2` | `make cny-overseas-card-routes` | — | [docs](https://xworktech.com/docs) |
 | `XW-EB-09` | 独立开发观察者计划：AI × 可观测 SaaS 首季 | `v0.1-r5` | `v0.1-r5` | `make indie-observer` | Drive | [docs](https://xworktech.com/docs) |
-| — | 图解经典设计模式 · 遇到 AI 时代 | `v0.1` | `v0.1` | `make design-patterns-ai` | 构建时内联 SVG | [docs](https://xworktech.com/docs) |
+| `XW-EB-010` | 图解经典设计模式 · 遇到 AI 时代 | `v0.1` | `v0.1` | `make design-patterns-ai` | 构建时内联 SVG | [docs](https://xworktech.com/docs) |
+| `XW-EB-011` | 开源 IT 软件案例集 | 目录稿（01–04 + 05 Stripe 参考指南） | `v0.1-catalog` | 尚无合订本构建 | — | [系列文件夹](https://drive.google.com/drive/folders/13ivO4i4Ou49zyNZDt_GgHzdje-JFCXmb) |
 
-† Drive 上最新入库 PDF 仍为 `v0.2.6`；`main` 源码已是 `v0.2.7`（PR #13），PDF 待另行入库。当 PDF 最新与 main 源码不一致时**并列标注**，不以源码版本静默覆盖 PDF 最新。
+† Drive 最新 PDF（用户 2026-12-02 清单）：XW-EB-05 为 `v0.2.8`，XW-EB-06 为 `v0.9.7`。对应 `main` 源码仍为 `v0.2.7`、`v0.9.6`；内容升版 PR 尚未合入：[PR #16](https://github.com/ai-workspace-services/ebooks/pull/16)（`v0.2.8`）、[PR #14](https://github.com/ai-workspace-services/ebooks/pull/14)（`v0.9.7`）。当 PDF 最新与 main 源码不一致时**并列标注**，不以源码版本静默覆盖 PDF 最新。
 
 ## 用法
 
