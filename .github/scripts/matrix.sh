@@ -3,7 +3,11 @@
 # tag <slug>-v<ver> -> that book only (VERSION must match); tag v* or non-tag -> all books.
 set -euo pipefail
 ref="${GITHUB_REF_NAME:-}"; type="${GITHUB_REF_TYPE:-branch}"
-all=$(cd books && ls -d */ | tr -d / )
+# Skip catalog placeholders (e.g. books/oss-it-cases/CATALOG_ONLY): they have no combined PDF.
+all=$(cd books && for d in */; do
+  [[ -f "${d}CATALOG_ONLY" ]] && continue
+  printf '%s\n' "${d%/}"
+done)
 sel="$all"
 if [[ "$type" == tag && "$ref" != v* ]]; then
   slug="${ref%-v*}"; ver="${ref##*-v}"

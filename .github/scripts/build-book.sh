@@ -2,6 +2,11 @@
 # Build one book. Books whose Drive assets are unavailable are reported as skipped (outcome=skipped), never as a silent pass.
 set -uo pipefail
 slug="$1"; dir="books/$slug"
+if [[ -f "$dir/CATALOG_ONLY" ]]; then
+  msg="$slug: catalog placeholder (no combined PDF in this repo). Build skipped."
+  echo "::notice title=catalog placeholder::$msg"; echo "### ℹ️ $msg" >> "$GITHUB_STEP_SUMMARY"
+  echo "outcome=skipped" >> "$GITHUB_OUTPUT"; exit 0
+fi
 if [[ -f "$dir/assets.manifest.json" ]]; then
   ( cd "$dir" && ./fetch-assets.sh ); rc=$?
   if [[ $rc == 78 ]]; then
